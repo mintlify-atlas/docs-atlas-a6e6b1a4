@@ -1,0 +1,161 @@
+{
+  "projectType": "saas",
+  "projectName": "Ente",
+  "projectDescription": "End-to-end encrypted cloud platform for photos, authentication, and secure storage",
+  "theme": "mint",
+  "primaryColor": "#42BA96",
+  "lightColor": "#6DD5B0",
+  "darkColor": "#2D9977",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart"]
+          },
+          {
+            "group": "Products",
+            "pages": [
+              "products/photos",
+              "products/auth",
+              "products/locker"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/overview",
+              "architecture/encryption",
+              "architecture/key-management",
+              "architecture/sharing"
+            ]
+          },
+          {
+            "group": "Self-Hosting",
+            "pages": [
+              "self-hosting/overview",
+              "self-hosting/server-setup",
+              "self-hosting/configuration",
+              "self-hosting/docker",
+              "self-hosting/troubleshooting"
+            ]
+          },
+          {
+            "group": "Clients",
+            "pages": [
+              "clients/mobile",
+              "clients/web",
+              "clients/desktop",
+              "clients/cli"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": [
+              "api/authentication/overview",
+              "api/authentication/send-otp",
+              "api/authentication/verify-otp",
+              "api/authentication/logout"
+            ]
+          },
+          {
+            "group": "User Management",
+            "pages": [
+              "api/users/get-details",
+              "api/users/set-attributes",
+              "api/users/delete-account"
+            ]
+          },
+          {
+            "group": "Collections",
+            "pages": [
+              "api/collections/create",
+              "api/collections/list",
+              "api/collections/share",
+              "api/collections/delete"
+            ]
+          },
+          {
+            "group": "Files",
+            "pages": [
+              "api/files/upload",
+              "api/files/download",
+              "api/files/metadata",
+              "api/files/trash"
+            ]
+          },
+          {
+            "group": "Sharing",
+            "pages": [
+              "api/sharing/create-link",
+              "api/sharing/public-collections",
+              "api/sharing/manage-access"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "CLI",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": ["cli/overview", "cli/installation"]
+          },
+          {
+            "group": "Commands",
+            "pages": [
+              "cli/commands/account",
+              "cli/commands/export",
+              "cli/commands/auth-decrypt",
+              "cli/commands/admin"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "cli/configuration/accounts",
+              "cli/configuration/self-hosted"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "End-to-end encrypted photo storage and sharing",
+    "Two-factor authentication (TOTP) with cloud backup",
+    "Secure document and credential storage",
+    "Self-hostable server with Docker support",
+    "Multi-platform clients (iOS, Android, Web, Desktop)",
+    "Face recognition and semantic search",
+    "Family sharing and collaborative albums",
+    "CLI for export and automation"
+  ],
+  "publicApiSurface": [
+    "/users/ott (Send OTP for authentication)",
+    "/users/verify-email (Verify email with OTP)",
+    "/users/logout (Logout user)",
+    "/users (Get user details)",
+    "/users/attributes (Set user attributes)",
+    "/collections (Create/list collections)",
+    "/collections/share (Share collections)",
+    "/files (Upload/download files)",
+    "/files/trash (Trash files)",
+    "/public-collection (Public collection access)",
+    "/cast (Chromecast support)",
+    "/passkeys (Passkey authentication)",
+    "/family (Family plan management)",
+    "/billing (Subscription management)",
+    "CLI: ente account add/list/update",
+    "CLI: ente export",
+    "CLI: ente auth decrypt",
+    "CLI: ente admin (user management)"
+  ]
+}
